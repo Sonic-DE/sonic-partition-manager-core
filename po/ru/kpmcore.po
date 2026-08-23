@@ -1664,73 +1664,73 @@ msgstr "ext4"
 #: fs/filesystem.cpp:512
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "linuxswap"
+msgid "Linux swap"
 msgstr "Область подкачки Linux"
 
 #: fs/filesystem.cpp:513
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "freebsdswap"
+msgid "FreeBSD swap"
 msgstr "Область подкачки FreeBSD"
 
 #: fs/filesystem.cpp:514
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "fat16"
+msgid "FAT16"
 msgstr "FAT16"
 
 #: fs/filesystem.cpp:515
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "fat32"
+msgid "FAT32"
 msgstr "FAT32"
 
 #: fs/filesystem.cpp:516
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "ntfs"
+msgid "NTFS"
 msgstr "NTFS"
 
 #: fs/filesystem.cpp:517
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "reiser"
-msgstr "Reiser FS"
+msgid "ReiserFS"
+msgstr "ReiserFS"
 
 #: fs/filesystem.cpp:518
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "reiser4"
+msgid "Reiser4"
 msgstr "Reiser4"
 
 #: fs/filesystem.cpp:519
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "xfs"
+msgid "XFS"
 msgstr "XFS"
 
 #: fs/filesystem.cpp:520
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "jfs"
+msgid "JFS"
 msgstr "JFS"
 
 #: fs/filesystem.cpp:521
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "hfs"
+msgid "HFS"
 msgstr "HFS"
 
 #: fs/filesystem.cpp:522
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "hfsplus"
+msgid "HFS Plus"
 msgstr "HFS Plus"
 
 #: fs/filesystem.cpp:523
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "ufs"
+msgid "UFS"
 msgstr "UFS"
 
 #: fs/filesystem.cpp:524
@@ -1742,79 +1742,79 @@ msgstr "неформатированный"
 #: fs/filesystem.cpp:525
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "btrfs"
+msgid "Btrfs"
 msgstr "Btrfs"
 
 #: fs/filesystem.cpp:526
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "hpfs"
+msgid "HPFS"
 msgstr "HPFS"
 
 #: fs/filesystem.cpp:527
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "luks"
+msgid "LUKS"
 msgstr "LUKS"
 
 #: fs/filesystem.cpp:528
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "ocfs2"
+msgid "OCFS2"
 msgstr "OCFS2"
 
 #: fs/filesystem.cpp:529
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "zfs"
+msgid "ZFS"
 msgstr "ZFS"
 
 #: fs/filesystem.cpp:530
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "exfat"
+msgid "exFAT"
 msgstr "exFAT"
 
 #: fs/filesystem.cpp:531
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "nilfs2"
+msgid "NILFS2"
 msgstr "NILFS2"
 
 #: fs/filesystem.cpp:532
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "lvm2 pv"
-msgstr "Физический том LVM2"
+msgid "LVM PV"
+msgstr "Физический том LVM"
 
 #: fs/filesystem.cpp:533
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "f2fs"
+msgid "F2FS"
 msgstr "F2FS"
 
 #: fs/filesystem.cpp:534
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "udf"
+msgid "UDF"
 msgstr "UDF"
 
 #: fs/filesystem.cpp:535
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "iso9660"
+msgid "ISO 9660"
 msgstr "ISO 9660"
 
 #: fs/filesystem.cpp:536
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "luks2"
-msgstr "LUKS2"
+msgid "LUKS 2"
+msgstr "LUKS 2"
 
 #: fs/filesystem.cpp:537
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "fat12"
+msgid "FAT12"
 msgstr "FAT12"
 
 #: fs/filesystem.cpp:538
@@ -1832,20 +1832,20 @@ msgstr "BitLocker"
 #: fs/filesystem.cpp:540
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "apfs"
+msgid "APFS"
 msgstr "APFS"
 
 #: fs/filesystem.cpp:541
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "minix"
+msgid "MINIX"
 msgstr "MINIX"
 
 #: fs/filesystem.cpp:542
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "bcachefs"
-msgstr "bcachefs"
+msgid "Bcachefs"
+msgstr "Bcachefs"
 
 #: fs/filesystem.cpp:585 fs/luks.cpp:161
 #, kde-kuit-format
@@ -5885,3 +5885,115 @@ msgstr "Система:"
 #~ msgctxt "@label"
 #~ msgid "Partition"
 #~ msgstr "Раздел"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "linuxswap"
+#~ msgstr "Область подкачки Linux"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "freebsdswap"
+#~ msgstr "Область подкачки FreeBSD"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "fat16"
+#~ msgstr "FAT16"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "fat32"
+#~ msgstr "FAT32"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "ntfs"
+#~ msgstr "NTFS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "reiser"
+#~ msgstr "Reiser FS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "reiser4"
+#~ msgstr "Reiser4"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "xfs"
+#~ msgstr "XFS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "jfs"
+#~ msgstr "JFS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "hfs"
+#~ msgstr "HFS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "hfsplus"
+#~ msgstr "HFS Plus"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "ufs"
+#~ msgstr "UFS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "btrfs"
+#~ msgstr "Btrfs"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "hpfs"
+#~ msgstr "HPFS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "luks"
+#~ msgstr "LUKS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "ocfs2"
+#~ msgstr "OCFS2"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "zfs"
+#~ msgstr "ZFS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "exfat"
+#~ msgstr "exFAT"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "nilfs2"
+#~ msgstr "NILFS2"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "lvm2 pv"
+#~ msgstr "Физический том LVM2"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "f2fs"
+#~ msgstr "F2FS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "udf"
+#~ msgstr "UDF"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "iso9660"
+#~ msgstr "ISO 9660"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "luks2"
+#~ msgstr "LUKS2"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "fat12"
+#~ msgstr "FAT12"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "apfs"
+#~ msgstr "APFS"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "minix"
+#~ msgstr "MINIX"
+
+#~ msgctxt "@item filesystem name"
+#~ msgid "bcachefs"
+#~ msgstr "bcachefs"

@@ -1530,74 +1530,74 @@ msgstr ""
 #: fs/filesystem.cpp:512
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "linuxswap"
-msgstr ""
+msgid "Linux swap"
+msgstr "Linux-veksleminne"
 
 #: fs/filesystem.cpp:513
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "freebsdswap"
-msgstr ""
+msgid "FreeBSD swap"
+msgstr "FreeBSD-veksleminne"
 
 #: fs/filesystem.cpp:514
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "fat16"
-msgstr ""
+msgid "FAT16"
+msgstr "FAT16"
 
 #: fs/filesystem.cpp:515
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "fat32"
-msgstr ""
+msgid "FAT32"
+msgstr "FAT32"
 
 #: fs/filesystem.cpp:516
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "ntfs"
-msgstr ""
+msgid "NTFS"
+msgstr "NTFS"
 
 #: fs/filesystem.cpp:517
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "reiser"
-msgstr ""
+msgid "ReiserFS"
+msgstr "ReiserFS"
 
 #: fs/filesystem.cpp:518
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "reiser4"
-msgstr ""
+msgid "Reiser4"
+msgstr "Reiser4"
 
 #: fs/filesystem.cpp:519
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "xfs"
-msgstr ""
+msgid "XFS"
+msgstr "XFS"
 
 #: fs/filesystem.cpp:520
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "jfs"
-msgstr ""
+msgid "JFS"
+msgstr "JFS"
 
 #: fs/filesystem.cpp:521
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "hfs"
-msgstr ""
+msgid "HFS"
+msgstr "HFS"
 
 #: fs/filesystem.cpp:522
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "hfsplus"
-msgstr ""
+msgid "HFS Plus"
+msgstr "HFS Plus"
 
 #: fs/filesystem.cpp:523
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "ufs"
-msgstr ""
+msgid "UFS"
+msgstr "UFS"
 
 #: fs/filesystem.cpp:524
 #, kde-kuit-format
@@ -1608,80 +1608,80 @@ msgstr ""
 #: fs/filesystem.cpp:525
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "btrfs"
-msgstr ""
+msgid "Btrfs"
+msgstr "Btrfs"
 
 #: fs/filesystem.cpp:526
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "hpfs"
-msgstr ""
+msgid "HPFS"
+msgstr "HPFS"
 
 #: fs/filesystem.cpp:527
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "luks"
-msgstr ""
+msgid "LUKS"
+msgstr "LUKS"
 
 #: fs/filesystem.cpp:528
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "ocfs2"
-msgstr ""
+msgid "OCFS2"
+msgstr "OCFS2"
 
 #: fs/filesystem.cpp:529
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "zfs"
-msgstr ""
+msgid "ZFS"
+msgstr "ZFS"
 
 #: fs/filesystem.cpp:530
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "exfat"
-msgstr ""
+msgid "exFAT"
+msgstr "exFAT"
 
 #: fs/filesystem.cpp:531
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "nilfs2"
-msgstr ""
+msgid "NILFS2"
+msgstr "NILFS2"
 
 #: fs/filesystem.cpp:532
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "lvm2 pv"
-msgstr ""
+msgid "LVM PV"
+msgstr "LVM PV"
 
 #: fs/filesystem.cpp:533
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "f2fs"
-msgstr ""
+msgid "F2FS"
+msgstr "F2FS"
 
 #: fs/filesystem.cpp:534
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "udf"
-msgstr ""
+msgid "UDF"
+msgstr "UDF"
 
 #: fs/filesystem.cpp:535
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "iso9660"
-msgstr ""
+msgid "ISO 9660"
+msgstr "ISO 9660"
 
 #: fs/filesystem.cpp:536
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "luks2"
-msgstr ""
+msgid "LUKS 2"
+msgstr "LUKS 2"
 
 #: fs/filesystem.cpp:537
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "fat12"
-msgstr ""
+msgid "FAT12"
+msgstr "FAT12"
 
 #: fs/filesystem.cpp:538
 #, kde-kuit-format
@@ -1698,20 +1698,20 @@ msgstr ""
 #: fs/filesystem.cpp:540
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "apfs"
-msgstr ""
+msgid "APFS"
+msgstr "APFS"
 
 #: fs/filesystem.cpp:541
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "minix"
-msgstr ""
+msgid "MINIX"
+msgstr "MINIX"
 
 #: fs/filesystem.cpp:542
 #, kde-kuit-format
 msgctxt "@item filesystem name"
-msgid "bcachefs"
-msgstr ""
+msgid "Bcachefs"
+msgstr "Bcachefs"
 
 #: fs/filesystem.cpp:585 fs/luks.cpp:161
 #, kde-kuit-format
